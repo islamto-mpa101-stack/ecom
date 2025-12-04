@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Islam E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h1 class="logo">FakeStore</h1>
+        <ul class="nav-links">
+            <li id="nav-products" class="active">Products</li>
+            <li id="nav-wishlist">Wishlist <span class="count" id="wishlist-count">0</span></li>
+            <li id="nav-cart">Cart <span class="count" id="cart-count">0</span></li>
+        </ul>
+        <input type="text" id="search-input" placeholder="Search products..." style="margin-left: 20px; padding: 5px;">
+    </nav>
+
+    <section id="products-section" class="section">
+        <h2>Products</h2>
+        <div id="products" class="grid"></div>
+    </section>
+
+    <section id="wishlist-section" class="section hidden">
+        <h2>Wishlist</h2>
+        <div id="wishlist" class="grid"></div>
+    </section>
+
+    <section id="cart-section" class="section hidden">
+        <h2>Your Cart</h2>
+        <div id="cart" class="grid"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
